@@ -6,6 +6,12 @@ Gatsby・TypeScript・Three.js で作ったポートフォリオ兼ブログで�
 
 公開サイト: <https://gatsbybase.vercel.app/>
 
+![トップページ。「Web Development」の見出しと、姉妹サイトのラベルが周回する紫色の地球](./docs/screenshots/hero.webp)
+
+| About | Skills | Blog |
+| ----- | ------ | ---- |
+| ![About セクション](./docs/screenshots/about.webp) | ![Skills セクション](./docs/screenshots/skills.webp) | ![Blog セクション](./docs/screenshots/blog.webp) |
+
 ## 技術スタック
 
 | 分野             | 使用技術                                                  |

@@ -6,6 +6,12 @@ A portfolio and blog built with Gatsby, TypeScript and Three.js. Articles are wr
 
 Live site: <https://gatsbybase.vercel.app/>
 
+![Home page: the "Web Development" heading beside a purple planet with a sister-site label in orbit](./docs/screenshots/hero.webp)
+
+| About | Skills | Blog |
+| ----- | ------ | ---- |
+| ![About section](./docs/screenshots/about.webp) | ![Skills section](./docs/screenshots/skills.webp) | ![Blog section](./docs/screenshots/blog.webp) |
+
 ## Tech stack
 
 | Area         | Tools                                                     |
